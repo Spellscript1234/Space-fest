@@ -1,0 +1,22 @@
+.planetIcon:hover{
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+  filter: brightness(130%);
+}
+
+.name{
+  background-color:white;
+  color:black;
+  z-index:4;
+  border-radius: 10%;
+  align-items: center;
+}
+
+.planetIcon{
+  z-index:2;
+}
+
+.wrap{
+  display: flex;
+  flex-direction: column;;
+}

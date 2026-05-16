@@ -1,0 +1,15 @@
+.head ul {
+  display:flex;
+  flex-direction: row;
+  gap:17px;
+  background-color: rgb(101, 98, 98);
+  list-style: none;
+  height:auto;
+  font-size: 40px;
+  flex-wrap: wrap;
+  justify-content: right;
+}
+
+.head a{
+  text-decoration: none;
+}
