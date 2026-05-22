@@ -1,0 +1,25 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.container{
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: grid; /* Changed to Grid to force a physical column divide */
+  grid-template-columns: 1fr 380px; 
+  overflow: hidden;
+  background-image: url("/schedule.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}

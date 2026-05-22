@@ -2,21 +2,20 @@ html,
 body {
   margin: 0;
   padding: 0;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 .schedule {
   position: relative;
   width: 100%;
-  height: 100vh;
-  display: grid; /* Changed to Grid to force a physical column divide */
-  grid-template-columns: 1fr 380px; 
-  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
   background-image: url("/schedule.jpg");
   background-size: cover;
   background-position: center;
 }
 
+/* dark overlay */
 .overlay {
   position: absolute;
   inset: 0;
@@ -24,27 +23,28 @@ body {
   z-index: 1;
 }
 
+/* PERFECT CENTER LAYER */
 .central {
-  position: relative; 
-  height: 100%;
-  width: 100%;
+  position: absolute;
+  inset: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 2; 
+  z-index: 2;
 }
 
-
+/* earth */
 .earth {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%); 
-  width: 350px; 
+  transform: translate(-50%, -50%);
+  width: 350px;
   height: auto;
-  z-index: 2;
+  z-index: 3;
 }
 
+/* orbit */
 .orbitCircle {
   position: absolute;
   top: 50%;
@@ -54,13 +54,14 @@ body {
   height: 500px;
   border-radius: 50%;
   border: 2px dashed rgba(255, 255, 255, 0.5);
-  z-index: 1;
+  z-index: 2;
 }
 
+/* clocks around orbit */
 .clock {
   position: absolute;
   border: white solid 6px;
-  z-index: 3;
+  z-index: 4;
   border-radius: 10%;
   color: white;
   padding: 5px 15px;
@@ -69,35 +70,41 @@ body {
   text-shadow: 0 0 10px black;
 }
 
+/* top buttons */
 .buttons {
   display: flex;
   z-index: 20;
   position: absolute;
   top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
   gap: 15px;
   align-items: center;
   justify-content: center;
 }
 
-
+/* right panel */
 .right {
-  position: relative; 
+  position: relative;
+  margin-left: auto;
   height: calc(100vh - 14px);
-  margin: 7px;
+  width: 350px;
+  margin-top: 7px;
+  margin-right: 7px;
   padding: 24px;
   box-sizing: border-box;
-  background-color: rgba(25, 22, 22, 0.85); 
+  background-color: rgba(25, 22, 22, 0.85);
   border: 1px solid rgb(120, 111, 120);
   border-radius: 12px;
   color: whitesmoke;
-  z-index: 5;
+  z-index: 10;
   display: flex;
   flex-direction: column;
   gap: 20px;
   overflow-y: auto;
 }
 
-
+/* focused card */
 .focusedEventCard {
   position: relative;
   width: 100%;
@@ -107,6 +114,7 @@ body {
   border-radius: 8px;
 }
 
+/* event list */
 .eventList {
   list-style: none;
   padding: 0;
@@ -129,6 +137,7 @@ body {
 .eventListItem li {
   list-style: none;
 }
+
 .eventListItem.activeListItem {
   color: #ffd700;
   font-weight: bold;
@@ -136,9 +145,48 @@ body {
   border-color: rgba(255, 215, 0, 0.4);
 }
 
-.more{
-  background:rgb(18, 18, 84);
-  color:white;
-  border:1px rgb(10, 10, 26) solid;
+/* button */
+.more {
+  background: rgb(18, 18, 84);
+  color: white;
+  border: 1px rgb(10, 10, 26) solid;
   box-shadow: blueviolet;
+}
+
+/* MOBILE */
+@media screen and (max-width: 480px) {
+
+  .schedule {
+    min-height: 160vh;
+  }
+
+  .right {
+    position: relative;
+    width: calc(100% - 20px);
+    height: auto;
+    margin: 0 auto;
+    margin-top: 100vh;
+    border-radius: 12px;
+  }
+
+  .orbitCircle {
+    width: 300px;
+    height: 300px;
+  }
+
+  .earth {
+    width: 200px;
+  }
+
+  .clock {
+    font-size: 18px;
+    padding: 4px 8px;
+    border-width: 3px;
+  }
+
+  .buttons {
+    top: 20px;
+    flex-wrap: wrap;
+    width: 90%;
+  }
 }

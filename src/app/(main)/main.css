@@ -1,7 +1,6 @@
-.bg {
+html, body{
   height: 100%;
-  background-image: url("/images/bg.jpg");
-
+  background-image: url("/schedule.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

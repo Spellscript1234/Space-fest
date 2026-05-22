@@ -30,7 +30,7 @@ export default function Login() {
           <label htmlFor="password">Password</label>
           <input type="password" id="password" placeholder="Enter your password" value={password} onChange={(e) => setPassword(e.target.value)} required/>
           <button type="submit" className={style.btn}>Login </button>
-          <p>Dont have an account? <span><Link href="/signup">Sign up</Link></span></p>
+          <p className={style.text}>Dont have an account? <span><Link href="/signup">Sign up</Link></span></p>
         </form>
       </div>
     </main>

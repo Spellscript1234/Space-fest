@@ -14,8 +14,8 @@ const teamData = [
 
 export default function TeamsPage() {
   return (
-    <div className={styles.teams}>
     <div className={styles.container}>
+      <div className={styles.overlay}></div>
       <h1 className={styles.title}>Stars of our galaxy</h1>
       <div className={styles.teamGrid}>
         {teamData.map(member => (
@@ -28,7 +28,6 @@ export default function TeamsPage() {
           </div>
         ))}
       </div>
-    </div>
     </div>
   );
 }

@@ -3,6 +3,7 @@ body {
   margin: 0;
   padding: 0;
   overflow: hidden;
+  color:white;
 }
 
 .profile{
@@ -13,6 +14,7 @@ body {
   background-image: url("/schedule.jpg");
   background-size: cover;
   background-position: center;
+  z-index: 4;
 }
 
 .overlay {
@@ -21,4 +23,27 @@ body {
   background-color: rgba(0, 0, 0, 0.5);
   z-index: 1;
    pointer-events: none;
+}
+
+.formSec{
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  left:50%;
+  top:50%;
+  transform: translate(-50%,-50%);
+  gap:8px;
+  border:1px white solid;
+  background-color: rgb(44, 42, 42);
+  padding:10px;
+  border-radius: 5%;
+}
+
+.buttons{
+  display: flex;
+  flex-direction: column;
+  gap:4px;
+  align-items: center;
+  border-radius: 5%;
 }

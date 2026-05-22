@@ -75,6 +75,10 @@
   animation: slideIn 1.2s ease forwards;
 }
 
+.text{
+  color:white;
+}
+
 @keyframes slideIn {
   from {
     opacity: 0;

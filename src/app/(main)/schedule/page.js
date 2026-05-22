@@ -20,7 +20,8 @@ const day1 = [
 
 const day2 = [
   { id: 1, time: "07:00", event: "Pitch the cosmos", type: "sun" },
-  { id: 2, time: "21:00", event: "Closing ceremony", type: "moon" }
+  { id: 2, time: "09:00", event: "Cosmomath", type:"sun"},
+  { id: 3, time: "18:00", event: "Closing ceremony", type: "moon" },
 ];
 
 export default function SchedulePage() {
