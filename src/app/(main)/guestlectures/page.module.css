@@ -2,19 +2,23 @@ html,
 body {
   margin: 0;
   padding: 0;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
-.container{
+.container {
   position: relative;
   width: 100%;
-  height: 100vh;
-  display: grid; /* Changed to Grid to force a physical column divide */
-  grid-template-columns: 1fr 380px; 
-  overflow: hidden;
+  min-height: 100vh;
   background-image: url("/schedule.jpg");
   background-size: cover;
   background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 60px 20px;
+  box-sizing: border-box;
 }
 
 .overlay {
@@ -22,4 +26,49 @@ body {
   inset: 0;
   background-color: rgba(0, 0, 0, 0.5);
   z-index: 1;
+}
+
+/* cards wrapper */
+.cards {
+  position: relative;
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  width: 100%;
+  max-width: 500px;
+}
+
+/* individual card */
+.card {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.08);
+
+  border-radius: 20px;
+  border: 1px solid cyan;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: white;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
 }
