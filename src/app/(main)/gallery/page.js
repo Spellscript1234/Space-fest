@@ -1,9 +1,9 @@
 import styles from "./page.module.css";
 
 const photos = [
-  { id: 1, url: "/ss.png", title: "NSSC 2024" },
-  { id: 2, url: "/ss.png", title: "Astronomy Night" },
-  { id: 3, url: "/ss.png", title: "Workshop Alpha" }
+  { id: 1, url: "", title: "NSSC 2024" },
+  { id: 2, url: "", title: "Astronomy Night" },
+  { id: 3, url: "", title: "Workshop Alpha" }
 ];
 
 export default function GalleryPage() {
